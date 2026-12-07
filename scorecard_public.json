@@ -1,27 +1,27 @@
 {
  "total": {
-  "dias": 58,
+  "dias": 59,
   "tp": 98,
   "sl": 79,
   "abiertos": 13,
-  "no_activados": 176,
+  "no_activados": 182,
   "rr_neto": 112.0,
   "verdes": 35,
   "rojos": 20,
-  "planos": 3,
+  "planos": 4,
   "cerrados": 177,
   "tasa_tp": 55.4
  },
  "mes": {
-  "dias": 4,
+  "dias": 5,
   "tp": 12,
   "sl": 5,
   "abiertos": 0,
-  "no_activados": 7,
+  "no_activados": 13,
   "rr_neto": 22.0,
   "verdes": 3,
   "rojos": 1,
-  "planos": 0,
+  "planos": 1,
   "cerrados": 17,
   "tasa_tp": 70.6
  },
@@ -31,7 +31,7 @@
    "tp": 51,
    "sl": 36,
    "abiertos": 10,
-   "no_activados": 83,
+   "no_activados": 86,
    "rr_neto": 71.0,
    "verdes": 0,
    "rojos": 0,
@@ -44,7 +44,7 @@
    "tp": 47,
    "sl": 43,
    "abiertos": 3,
-   "no_activados": 93,
+   "no_activados": 96,
    "rr_neto": 41.0,
    "verdes": 0,
    "rojos": 0,
@@ -108,8 +108,8 @@
   }
  },
  "primer_dia": "2026-09-08",
- "ultimo_dia": "2026-12-04",
- "generado": "2026-12-04T15:20",
+ "ultimo_dia": "2026-12-07",
+ "generado": "2026-12-07T15:21",
  "reglas_version": "2026-09-18",
  "dias": [
   {
@@ -4747,6 +4747,83 @@
      },
      {
       "etiqueta": "resistencia 27,753",
+      "rol": "resistencia",
+      "direccion": "short",
+      "estado": "no_activado",
+      "rr": null,
+      "rr_parcial": null,
+      "hora": null,
+      "intentos": 1
+     }
+    ]
+   }
+  },
+  {
+   "fecha": "2026-12-07",
+   "rr": 0.0,
+   "tp": 0,
+   "sl": 0,
+   "abiertos": 0,
+   "no_activados": 6,
+   "color": "plano",
+   "completo": true,
+   "acumulado": 112.0,
+   "niveles": {
+    "ES": [
+     {
+      "etiqueta": "soporte 7,019",
+      "rol": "soporte",
+      "direccion": "long",
+      "estado": "no_activado",
+      "rr": null,
+      "rr_parcial": null,
+      "hora": null,
+      "intentos": 1
+     },
+     {
+      "etiqueta": "pivote 7,309",
+      "rol": "pivote",
+      "direccion": "short",
+      "estado": "no_activado",
+      "rr": null,
+      "rr_parcial": null,
+      "hora": null,
+      "intentos": 1
+     },
+     {
+      "etiqueta": "resistencia 7,520",
+      "rol": "resistencia",
+      "direccion": "short",
+      "estado": "no_activado",
+      "rr": null,
+      "rr_parcial": null,
+      "hora": null,
+      "intentos": 1
+     }
+    ],
+    "NQ": [
+     {
+      "etiqueta": "soporte 25,568",
+      "rol": "soporte",
+      "direccion": "long",
+      "estado": "no_activado",
+      "rr": null,
+      "rr_parcial": null,
+      "hora": null,
+      "intentos": 1
+     },
+     {
+      "etiqueta": "pivote 26,977",
+      "rol": "pivote",
+      "direccion": "short",
+      "estado": "no_activado",
+      "rr": null,
+      "rr_parcial": null,
+      "hora": null,
+      "intentos": 1
+     },
+     {
+      "etiqueta": "resistencia 27,630",
       "rol": "resistencia",
       "direccion": "short",
       "estado": "no_activado",
