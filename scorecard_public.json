@@ -1,97 +1,97 @@
 {
  "total": {
-  "dias": 60,
+  "dias": 61,
   "tp": 99,
-  "sl": 82,
+  "sl": 87,
   "abiertos": 13,
-  "no_activados": 184,
-  "rr_neto": 109.0,
+  "no_activados": 185,
+  "rr_neto": 99.0,
   "verdes": 35,
-  "rojos": 21,
+  "rojos": 22,
   "planos": 4,
-  "cerrados": 181,
-  "tasa_tp": 54.7
+  "cerrados": 186,
+  "tasa_tp": 53.2
  },
  "mes": {
-  "dias": 6,
+  "dias": 7,
   "tp": 13,
-  "sl": 8,
+  "sl": 13,
   "abiertos": 0,
-  "no_activados": 15,
-  "rr_neto": 19.0,
+  "no_activados": 16,
+  "rr_neto": 9.0,
   "verdes": 3,
-  "rojos": 2,
+  "rojos": 3,
   "planos": 1,
-  "cerrados": 21,
-  "tasa_tp": 61.9
+  "cerrados": 26,
+  "tasa_tp": 50.0
  },
  "por_instrumento": {
   "ES": {
    "dias": 0,
    "tp": 51,
-   "sl": 37,
+   "sl": 40,
    "abiertos": 10,
    "no_activados": 88,
-   "rr_neto": 69.0,
+   "rr_neto": 63.0,
    "verdes": 0,
    "rojos": 0,
    "planos": 0,
-   "cerrados": 88,
-   "tasa_tp": 58.0
+   "cerrados": 91,
+   "tasa_tp": 56.0
   },
   "NQ": {
    "dias": 0,
    "tp": 48,
-   "sl": 45,
+   "sl": 47,
    "abiertos": 3,
-   "no_activados": 96,
-   "rr_neto": 40.0,
+   "no_activados": 97,
+   "rr_neto": 36.0,
    "verdes": 0,
    "rojos": 0,
    "planos": 0,
-   "cerrados": 93,
-   "tasa_tp": 51.6
+   "cerrados": 95,
+   "tasa_tp": 50.5
   }
  },
  "por_rol": {
   "soporte": {
    "dias": 0,
    "tp": 27,
-   "sl": 25,
+   "sl": 26,
    "abiertos": 0,
    "no_activados": 0,
-   "rr_neto": 24.0,
+   "rr_neto": 22.0,
    "verdes": 0,
    "rojos": 0,
    "planos": 0,
-   "cerrados": 52,
-   "tasa_tp": 51.9
+   "cerrados": 53,
+   "tasa_tp": 50.9
   },
   "pivote": {
    "dias": 0,
    "tp": 47,
-   "sl": 27,
+   "sl": 29,
    "abiertos": 0,
    "no_activados": 0,
-   "rr_neto": 78.0,
+   "rr_neto": 74.0,
    "verdes": 0,
    "rojos": 0,
    "planos": 0,
-   "cerrados": 74,
-   "tasa_tp": 63.5
+   "cerrados": 76,
+   "tasa_tp": 61.8
   },
   "resistencia": {
    "dias": 0,
    "tp": 18,
-   "sl": 25,
+   "sl": 27,
    "abiertos": 0,
    "no_activados": 0,
-   "rr_neto": 0.0,
+   "rr_neto": -4.0,
    "verdes": 0,
    "rojos": 0,
    "planos": 0,
-   "cerrados": 43,
-   "tasa_tp": 41.9
+   "cerrados": 45,
+   "tasa_tp": 40.0
   },
   "escenario": {
    "dias": 0,
@@ -108,8 +108,8 @@
   }
  },
  "primer_dia": "2026-09-08",
- "ultimo_dia": "2026-12-08",
- "generado": "2026-12-08T15:21",
+ "ultimo_dia": "2026-12-09",
+ "generado": "2026-12-09T15:21",
  "reglas_version": "2026-09-18",
  "dias": [
   {
@@ -4907,6 +4907,83 @@
       "rr": -2.0,
       "rr_parcial": null,
       "hora": "08:56",
+      "intentos": 2
+     }
+    ]
+   }
+  },
+  {
+   "fecha": "2026-12-09",
+   "rr": -10.0,
+   "tp": 0,
+   "sl": 5,
+   "abiertos": 0,
+   "no_activados": 1,
+   "color": "rojo",
+   "completo": true,
+   "acumulado": 99.0,
+   "niveles": {
+    "ES": [
+     {
+      "etiqueta": "soporte 7,208",
+      "rol": "soporte",
+      "direccion": "short",
+      "estado": "invalidado",
+      "rr": -2.0,
+      "rr_parcial": null,
+      "hora": "13:34",
+      "intentos": 2
+     },
+     {
+      "etiqueta": "pivote 7,264",
+      "rol": "pivote",
+      "direccion": "long",
+      "estado": "invalidado",
+      "rr": -2.0,
+      "rr_parcial": null,
+      "hora": "09:30",
+      "intentos": 2
+     },
+     {
+      "etiqueta": "resistencia 7,258",
+      "rol": "resistencia",
+      "direccion": "long",
+      "estado": "invalidado",
+      "rr": -2.0,
+      "rr_parcial": null,
+      "hora": "09:32",
+      "intentos": 2
+     }
+    ],
+    "NQ": [
+     {
+      "etiqueta": "soporte 26,197",
+      "rol": "soporte",
+      "direccion": "long",
+      "estado": "no_activado",
+      "rr": null,
+      "rr_parcial": null,
+      "hora": null,
+      "intentos": 1
+     },
+     {
+      "etiqueta": "pivote 26,582",
+      "rol": "pivote",
+      "direccion": "short",
+      "estado": "invalidado",
+      "rr": -2.0,
+      "rr_parcial": null,
+      "hora": "13:22",
+      "intentos": 2
+     },
+     {
+      "etiqueta": "resistencia 26,732",
+      "rol": "resistencia",
+      "direccion": "short",
+      "estado": "invalidado",
+      "rr": -2.0,
+      "rr_parcial": null,
+      "hora": "08:34",
       "intentos": 2
      }
     ]
