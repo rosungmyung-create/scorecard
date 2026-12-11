@@ -1,29 +1,29 @@
 {
  "total": {
-  "dias": 62,
-  "tp": 103,
-  "sl": 88,
+  "dias": 63,
+  "tp": 104,
+  "sl": 89,
   "abiertos": 13,
-  "no_activados": 186,
+  "no_activados": 190,
   "rr_neto": 108.0,
   "verdes": 36,
   "rojos": 22,
-  "planos": 4,
-  "cerrados": 191,
+  "planos": 5,
+  "cerrados": 193,
   "tasa_tp": 53.9
  },
  "mes": {
-  "dias": 8,
-  "tp": 17,
-  "sl": 14,
+  "dias": 9,
+  "tp": 18,
+  "sl": 15,
   "abiertos": 0,
-  "no_activados": 17,
+  "no_activados": 21,
   "rr_neto": 18.0,
   "verdes": 4,
   "rojos": 3,
-  "planos": 1,
-  "cerrados": 31,
-  "tasa_tp": 54.8
+  "planos": 2,
+  "cerrados": 33,
+  "tasa_tp": 54.5
  },
  "por_instrumento": {
   "ES": {
@@ -31,7 +31,7 @@
    "tp": 52,
    "sl": 41,
    "abiertos": 10,
-   "no_activados": 89,
+   "no_activados": 92,
    "rr_neto": 64.0,
    "verdes": 0,
    "rojos": 0,
@@ -41,15 +41,15 @@
   },
   "NQ": {
    "dias": 0,
-   "tp": 51,
-   "sl": 47,
+   "tp": 52,
+   "sl": 48,
    "abiertos": 3,
-   "no_activados": 97,
+   "no_activados": 98,
    "rr_neto": 44.0,
    "verdes": 0,
    "rojos": 0,
    "planos": 0,
-   "cerrados": 98,
+   "cerrados": 100,
    "tasa_tp": 52.0
   }
  },
@@ -69,29 +69,29 @@
   },
   "pivote": {
    "dias": 0,
-   "tp": 48,
+   "tp": 49,
    "sl": 30,
    "abiertos": 0,
    "no_activados": 0,
-   "rr_neto": 75.0,
+   "rr_neto": 77.0,
    "verdes": 0,
    "rojos": 0,
    "planos": 0,
-   "cerrados": 78,
-   "tasa_tp": 61.5
+   "cerrados": 79,
+   "tasa_tp": 62.0
   },
   "resistencia": {
    "dias": 0,
    "tp": 19,
-   "sl": 27,
+   "sl": 28,
    "abiertos": 0,
    "no_activados": 0,
-   "rr_neto": -2.0,
+   "rr_neto": -4.0,
    "verdes": 0,
    "rojos": 0,
    "planos": 0,
-   "cerrados": 46,
-   "tasa_tp": 41.3
+   "cerrados": 47,
+   "tasa_tp": 40.4
   },
   "escenario": {
    "dias": 0,
@@ -108,8 +108,8 @@
   }
  },
  "primer_dia": "2026-09-08",
- "ultimo_dia": "2026-12-10",
- "generado": "2026-12-10T15:20",
+ "ultimo_dia": "2026-12-11",
+ "generado": "2026-12-11T15:20",
  "reglas_version": "2026-09-18",
  "dias": [
   {
@@ -5061,6 +5061,83 @@
       "rr": 2.0,
       "rr_parcial": null,
       "hora": "08:38",
+      "intentos": 2
+     }
+    ]
+   }
+  },
+  {
+   "fecha": "2026-12-11",
+   "rr": 0.0,
+   "tp": 1,
+   "sl": 1,
+   "abiertos": 0,
+   "no_activados": 4,
+   "color": "plano",
+   "completo": true,
+   "acumulado": 108.0,
+   "niveles": {
+    "ES": [
+     {
+      "etiqueta": "soporte 6,908",
+      "rol": "soporte",
+      "direccion": "long",
+      "estado": "no_activado",
+      "rr": null,
+      "rr_parcial": null,
+      "hora": null,
+      "intentos": 1
+     },
+     {
+      "etiqueta": "pivote 7,142",
+      "rol": "pivote",
+      "direccion": "short",
+      "estado": "no_activado",
+      "rr": null,
+      "rr_parcial": null,
+      "hora": null,
+      "intentos": 1
+     },
+     {
+      "etiqueta": "resistencia 7,159",
+      "rol": "resistencia",
+      "direccion": null,
+      "estado": "no_activado",
+      "rr": null,
+      "rr_parcial": null,
+      "hora": null,
+      "intentos": 1
+     }
+    ],
+    "NQ": [
+     {
+      "etiqueta": "soporte 25,497",
+      "rol": "soporte",
+      "direccion": "long",
+      "estado": "no_activado",
+      "rr": null,
+      "rr_parcial": null,
+      "hora": null,
+      "intentos": 1
+     },
+     {
+      "etiqueta": "pivote 26,074",
+      "rol": "pivote",
+      "direccion": "short",
+      "estado": "cumplido",
+      "rr": 2.0,
+      "rr_parcial": null,
+      "hora": "08:37",
+      "intentos": 2
+     },
+     {
+      "etiqueta": "resistencia 26,320",
+      "rol": "resistencia",
+      "direccion": "short",
+      "estado": "invalidado",
+      "rr": -2.0,
+      "rr_parcial": null,
+      "hora": "10:17",
       "intentos": 2
      }
     ]
