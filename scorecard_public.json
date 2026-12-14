@@ -1,97 +1,97 @@
 {
  "total": {
-  "dias": 63,
-  "tp": 104,
-  "sl": 89,
+  "dias": 64,
+  "tp": 107,
+  "sl": 90,
   "abiertos": 13,
-  "no_activados": 190,
-  "rr_neto": 108.0,
-  "verdes": 36,
+  "no_activados": 192,
+  "rr_neto": 115.0,
+  "verdes": 37,
   "rojos": 22,
   "planos": 5,
-  "cerrados": 193,
-  "tasa_tp": 53.9
+  "cerrados": 197,
+  "tasa_tp": 54.3
  },
  "mes": {
-  "dias": 9,
-  "tp": 18,
-  "sl": 15,
+  "dias": 10,
+  "tp": 21,
+  "sl": 16,
   "abiertos": 0,
-  "no_activados": 21,
-  "rr_neto": 18.0,
-  "verdes": 4,
+  "no_activados": 23,
+  "rr_neto": 25.0,
+  "verdes": 5,
   "rojos": 3,
   "planos": 2,
-  "cerrados": 33,
-  "tasa_tp": 54.5
+  "cerrados": 37,
+  "tasa_tp": 56.8
  },
  "por_instrumento": {
   "ES": {
    "dias": 0,
-   "tp": 52,
+   "tp": 53,
    "sl": 41,
    "abiertos": 10,
-   "no_activados": 92,
-   "rr_neto": 64.0,
+   "no_activados": 94,
+   "rr_neto": 67.0,
    "verdes": 0,
    "rojos": 0,
    "planos": 0,
-   "cerrados": 93,
-   "tasa_tp": 55.9
+   "cerrados": 94,
+   "tasa_tp": 56.4
   },
   "NQ": {
    "dias": 0,
-   "tp": 52,
-   "sl": 48,
+   "tp": 54,
+   "sl": 49,
    "abiertos": 3,
    "no_activados": 98,
-   "rr_neto": 44.0,
+   "rr_neto": 48.0,
    "verdes": 0,
    "rojos": 0,
    "planos": 0,
-   "cerrados": 100,
-   "tasa_tp": 52.0
+   "cerrados": 103,
+   "tasa_tp": 52.4
   }
  },
  "por_rol": {
   "soporte": {
    "dias": 0,
-   "tp": 29,
-   "sl": 26,
+   "tp": 30,
+   "sl": 27,
    "abiertos": 0,
    "no_activados": 0,
-   "rr_neto": 28.0,
+   "rr_neto": 29.0,
    "verdes": 0,
    "rojos": 0,
    "planos": 0,
-   "cerrados": 55,
-   "tasa_tp": 52.7
+   "cerrados": 57,
+   "tasa_tp": 52.6
   },
   "pivote": {
    "dias": 0,
-   "tp": 49,
+   "tp": 50,
    "sl": 30,
    "abiertos": 0,
    "no_activados": 0,
-   "rr_neto": 77.0,
+   "rr_neto": 80.0,
    "verdes": 0,
    "rojos": 0,
    "planos": 0,
-   "cerrados": 79,
-   "tasa_tp": 62.0
+   "cerrados": 80,
+   "tasa_tp": 62.5
   },
   "resistencia": {
    "dias": 0,
-   "tp": 19,
+   "tp": 20,
    "sl": 28,
    "abiertos": 0,
    "no_activados": 0,
-   "rr_neto": -4.0,
+   "rr_neto": -1.0,
    "verdes": 0,
    "rojos": 0,
    "planos": 0,
-   "cerrados": 47,
-   "tasa_tp": 40.4
+   "cerrados": 48,
+   "tasa_tp": 41.7
   },
   "escenario": {
    "dias": 0,
@@ -108,8 +108,8 @@
   }
  },
  "primer_dia": "2026-09-08",
- "ultimo_dia": "2026-12-11",
- "generado": "2026-12-11T15:20",
+ "ultimo_dia": "2026-12-14",
+ "generado": "2026-12-14T15:20",
  "reglas_version": "2026-09-18",
  "dias": [
   {
@@ -5139,6 +5139,83 @@
       "rr_parcial": null,
       "hora": "10:17",
       "intentos": 2
+     }
+    ]
+   }
+  },
+  {
+   "fecha": "2026-12-14",
+   "rr": 7.0,
+   "tp": 3,
+   "sl": 1,
+   "abiertos": 0,
+   "no_activados": 2,
+   "color": "verde",
+   "completo": true,
+   "acumulado": 115.0,
+   "niveles": {
+    "ES": [
+     {
+      "etiqueta": "soporte 7,006",
+      "rol": "soporte",
+      "direccion": "long",
+      "estado": "cumplido",
+      "rr": 3.0,
+      "rr_parcial": null,
+      "hora": "11:39",
+      "intentos": 1
+     },
+     {
+      "etiqueta": "pivote 7,146",
+      "rol": "pivote",
+      "direccion": "short",
+      "estado": "no_activado",
+      "rr": null,
+      "rr_parcial": null,
+      "hora": null,
+      "intentos": 1
+     },
+     {
+      "etiqueta": "resistencia 7,406",
+      "rol": "resistencia",
+      "direccion": null,
+      "estado": "no_activado",
+      "rr": null,
+      "rr_parcial": null,
+      "hora": null,
+      "intentos": 1
+     }
+    ],
+    "NQ": [
+     {
+      "etiqueta": "soporte 26,309",
+      "rol": "soporte",
+      "direccion": "short",
+      "estado": "invalidado",
+      "rr": -2.0,
+      "rr_parcial": null,
+      "hora": "11:00",
+      "intentos": 2
+     },
+     {
+      "etiqueta": "pivote 26,352",
+      "rol": "pivote",
+      "direccion": "long",
+      "estado": "cumplido",
+      "rr": 3.0,
+      "rr_parcial": null,
+      "hora": "08:34",
+      "intentos": 1
+     },
+     {
+      "etiqueta": "resistencia 26,720",
+      "rol": "resistencia",
+      "direccion": "short",
+      "estado": "cumplido",
+      "rr": 3.0,
+      "rr_parcial": null,
+      "hora": "08:53",
+      "intentos": 1
      }
     ]
    }
