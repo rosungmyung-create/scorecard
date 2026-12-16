@@ -1,97 +1,97 @@
 {
  "total": {
-  "dias": 65,
-  "tp": 109,
-  "sl": 92,
+  "dias": 62,
+  "tp": 103,
+  "sl": 88,
   "abiertos": 13,
-  "no_activados": 194,
-  "rr_neto": 116.0,
-  "verdes": 38,
+  "no_activados": 186,
+  "rr_neto": 108.0,
+  "verdes": 36,
   "rojos": 22,
-  "planos": 5,
-  "cerrados": 201,
-  "tasa_tp": 54.2
+  "planos": 4,
+  "cerrados": 191,
+  "tasa_tp": 53.9
  },
  "mes": {
-  "dias": 11,
-  "tp": 23,
-  "sl": 18,
+  "dias": 8,
+  "tp": 17,
+  "sl": 14,
   "abiertos": 0,
-  "no_activados": 25,
-  "rr_neto": 26.0,
-  "verdes": 6,
+  "no_activados": 17,
+  "rr_neto": 18.0,
+  "verdes": 4,
   "rojos": 3,
-  "planos": 2,
-  "cerrados": 41,
-  "tasa_tp": 56.1
+  "planos": 1,
+  "cerrados": 31,
+  "tasa_tp": 54.8
  },
  "por_instrumento": {
   "ES": {
    "dias": 0,
-   "tp": 54,
-   "sl": 42,
+   "tp": 52,
+   "sl": 41,
    "abiertos": 10,
-   "no_activados": 95,
-   "rr_neto": 67.0,
+   "no_activados": 89,
+   "rr_neto": 64.0,
    "verdes": 0,
    "rojos": 0,
    "planos": 0,
-   "cerrados": 96,
-   "tasa_tp": 56.2
+   "cerrados": 93,
+   "tasa_tp": 55.9
   },
   "NQ": {
    "dias": 0,
-   "tp": 55,
-   "sl": 50,
+   "tp": 51,
+   "sl": 47,
    "abiertos": 3,
-   "no_activados": 99,
-   "rr_neto": 49.0,
+   "no_activados": 97,
+   "rr_neto": 44.0,
    "verdes": 0,
    "rojos": 0,
    "planos": 0,
-   "cerrados": 105,
-   "tasa_tp": 52.4
+   "cerrados": 98,
+   "tasa_tp": 52.0
   }
  },
  "por_rol": {
   "soporte": {
    "dias": 0,
-   "tp": 31,
-   "sl": 28,
+   "tp": 29,
+   "sl": 26,
    "abiertos": 0,
    "no_activados": 0,
-   "rr_neto": 30.0,
+   "rr_neto": 28.0,
    "verdes": 0,
    "rojos": 0,
    "planos": 0,
-   "cerrados": 59,
-   "tasa_tp": 52.5
+   "cerrados": 55,
+   "tasa_tp": 52.7
   },
   "pivote": {
    "dias": 0,
-   "tp": 51,
-   "sl": 31,
+   "tp": 48,
+   "sl": 30,
    "abiertos": 0,
    "no_activados": 0,
-   "rr_neto": 80.0,
+   "rr_neto": 75.0,
    "verdes": 0,
    "rojos": 0,
    "planos": 0,
-   "cerrados": 82,
-   "tasa_tp": 62.2
+   "cerrados": 78,
+   "tasa_tp": 61.5
   },
   "resistencia": {
    "dias": 0,
-   "tp": 20,
-   "sl": 28,
+   "tp": 19,
+   "sl": 27,
    "abiertos": 0,
    "no_activados": 0,
-   "rr_neto": -1.0,
+   "rr_neto": -2.0,
    "verdes": 0,
    "rojos": 0,
    "planos": 0,
-   "cerrados": 48,
-   "tasa_tp": 41.7
+   "cerrados": 46,
+   "tasa_tp": 41.3
   },
   "escenario": {
    "dias": 0,
@@ -109,7 +109,7 @@
  },
  "primer_dia": "2026-09-08",
  "ultimo_dia": "2026-12-15",
- "generado": "2026-12-15T15:20",
+ "generado": "2026-12-16T10:41",
  "reglas_version": "2026-09-18",
  "dias": [
   {
@@ -5069,233 +5069,41 @@
   {
    "fecha": "2026-12-11",
    "rr": 0.0,
-   "tp": 1,
-   "sl": 1,
+   "tp": 0,
+   "sl": 0,
    "abiertos": 0,
-   "no_activados": 4,
+   "no_activados": 0,
    "color": "plano",
    "completo": true,
    "acumulado": 108.0,
-   "niveles": {
-    "ES": [
-     {
-      "etiqueta": "soporte 6,908",
-      "rol": "soporte",
-      "direccion": "long",
-      "estado": "no_activado",
-      "rr": null,
-      "rr_parcial": null,
-      "hora": null,
-      "intentos": 1
-     },
-     {
-      "etiqueta": "pivote 7,142",
-      "rol": "pivote",
-      "direccion": "short",
-      "estado": "no_activado",
-      "rr": null,
-      "rr_parcial": null,
-      "hora": null,
-      "intentos": 1
-     },
-     {
-      "etiqueta": "resistencia 7,159",
-      "rol": "resistencia",
-      "direccion": null,
-      "estado": "no_activado",
-      "rr": null,
-      "rr_parcial": null,
-      "hora": null,
-      "intentos": 1
-     }
-    ],
-    "NQ": [
-     {
-      "etiqueta": "soporte 25,497",
-      "rol": "soporte",
-      "direccion": "long",
-      "estado": "no_activado",
-      "rr": null,
-      "rr_parcial": null,
-      "hora": null,
-      "intentos": 1
-     },
-     {
-      "etiqueta": "pivote 26,074",
-      "rol": "pivote",
-      "direccion": "short",
-      "estado": "cumplido",
-      "rr": 2.0,
-      "rr_parcial": null,
-      "hora": "08:37",
-      "intentos": 2
-     },
-     {
-      "etiqueta": "resistencia 26,320",
-      "rol": "resistencia",
-      "direccion": "short",
-      "estado": "invalidado",
-      "rr": -2.0,
-      "rr_parcial": null,
-      "hora": "10:17",
-      "intentos": 2
-     }
-    ]
-   }
+   "excluido": "rollover a marzo: niveles publicados en el contrato de diciembre (NQZ6/ESZ6), no comparables con el contrato operado",
+   "niveles": {}
   },
   {
    "fecha": "2026-12-14",
-   "rr": 7.0,
-   "tp": 3,
-   "sl": 1,
+   "rr": 0.0,
+   "tp": 0,
+   "sl": 0,
    "abiertos": 0,
-   "no_activados": 2,
-   "color": "verde",
+   "no_activados": 0,
+   "color": "plano",
    "completo": true,
-   "acumulado": 115.0,
-   "niveles": {
-    "ES": [
-     {
-      "etiqueta": "soporte 7,006",
-      "rol": "soporte",
-      "direccion": "long",
-      "estado": "cumplido",
-      "rr": 3.0,
-      "rr_parcial": null,
-      "hora": "11:39",
-      "intentos": 1
-     },
-     {
-      "etiqueta": "pivote 7,146",
-      "rol": "pivote",
-      "direccion": "short",
-      "estado": "no_activado",
-      "rr": null,
-      "rr_parcial": null,
-      "hora": null,
-      "intentos": 1
-     },
-     {
-      "etiqueta": "resistencia 7,406",
-      "rol": "resistencia",
-      "direccion": null,
-      "estado": "no_activado",
-      "rr": null,
-      "rr_parcial": null,
-      "hora": null,
-      "intentos": 1
-     }
-    ],
-    "NQ": [
-     {
-      "etiqueta": "soporte 26,309",
-      "rol": "soporte",
-      "direccion": "short",
-      "estado": "invalidado",
-      "rr": -2.0,
-      "rr_parcial": null,
-      "hora": "11:00",
-      "intentos": 2
-     },
-     {
-      "etiqueta": "pivote 26,352",
-      "rol": "pivote",
-      "direccion": "long",
-      "estado": "cumplido",
-      "rr": 3.0,
-      "rr_parcial": null,
-      "hora": "08:34",
-      "intentos": 1
-     },
-     {
-      "etiqueta": "resistencia 26,720",
-      "rol": "resistencia",
-      "direccion": "short",
-      "estado": "cumplido",
-      "rr": 3.0,
-      "rr_parcial": null,
-      "hora": "08:53",
-      "intentos": 1
-     }
-    ]
-   }
+   "acumulado": 108.0,
+   "excluido": "rollover a marzo: niveles publicados en el contrato de diciembre (NQZ6/ESZ6), no comparables con el contrato operado",
+   "niveles": {}
   },
   {
    "fecha": "2026-12-15",
-   "rr": 1.0,
-   "tp": 2,
-   "sl": 2,
+   "rr": 0.0,
+   "tp": 0,
+   "sl": 0,
    "abiertos": 0,
-   "no_activados": 2,
-   "color": "verde",
+   "no_activados": 0,
+   "color": "plano",
    "completo": true,
-   "acumulado": 116.0,
-   "niveles": {
-    "ES": [
-     {
-      "etiqueta": "soporte 7,006",
-      "rol": "soporte",
-      "direccion": "long",
-      "estado": "invalidado",
-      "rr": -2.0,
-      "rr_parcial": null,
-      "hora": "08:55",
-      "intentos": 2
-     },
-     {
-      "etiqueta": "pivote 7,011",
-      "rol": "pivote",
-      "direccion": "short",
-      "estado": "cumplido",
-      "rr": 2.0,
-      "rr_parcial": null,
-      "hora": "09:00",
-      "intentos": 2
-     },
-     {
-      "etiqueta": "resistencia 7,056",
-      "rol": "resistencia",
-      "direccion": null,
-      "estado": "no_activado",
-      "rr": null,
-      "rr_parcial": null,
-      "hora": null,
-      "intentos": 1
-     }
-    ],
-    "NQ": [
-     {
-      "etiqueta": "soporte 25,889",
-      "rol": "soporte",
-      "direccion": "long",
-      "estado": "cumplido",
-      "rr": 3.0,
-      "rr_parcial": null,
-      "hora": "13:11",
-      "intentos": 1
-     },
-     {
-      "etiqueta": "pivote 26,182",
-      "rol": "pivote",
-      "direccion": "short",
-      "estado": "invalidado",
-      "rr": -2.0,
-      "rr_parcial": null,
-      "hora": "08:37",
-      "intentos": 2
-     },
-     {
-      "etiqueta": "resistencia 26,711",
-      "rol": "resistencia",
-      "direccion": null,
-      "estado": "no_activado",
-      "rr": null,
-      "rr_parcial": null,
-      "hora": null,
-      "intentos": 1
-     }
-    ]
-   }
+   "acumulado": 108.0,
+   "excluido": "rollover a marzo: niveles publicados en el contrato de diciembre (NQZ6/ESZ6), no comparables con el contrato operado",
+   "niveles": {}
   }
  ]
 }
