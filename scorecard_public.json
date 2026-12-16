@@ -108,8 +108,8 @@
   }
  },
  "primer_dia": "2026-09-08",
- "ultimo_dia": "2026-12-15",
- "generado": "2026-12-16T10:41",
+ "ultimo_dia": "2026-12-16",
+ "generado": "2026-12-16T15:20",
  "reglas_version": "2026-09-18",
  "dias": [
   {
@@ -5094,6 +5094,19 @@
   },
   {
    "fecha": "2026-12-15",
+   "rr": 0.0,
+   "tp": 0,
+   "sl": 0,
+   "abiertos": 0,
+   "no_activados": 0,
+   "color": "plano",
+   "completo": true,
+   "acumulado": 108.0,
+   "excluido": "rollover a marzo: niveles publicados en el contrato de diciembre (NQZ6/ESZ6), no comparables con el contrato operado",
+   "niveles": {}
+  },
+  {
+   "fecha": "2026-12-16",
    "rr": 0.0,
    "tp": 0,
    "sl": 0,
