@@ -1,50 +1,50 @@
 {
  "total": {
-  "dias": 62,
-  "tp": 103,
+  "dias": 63,
+  "tp": 105,
   "sl": 88,
   "abiertos": 13,
-  "no_activados": 186,
-  "rr_neto": 108.0,
-  "verdes": 36,
+  "no_activados": 190,
+  "rr_neto": 113.0,
+  "verdes": 37,
   "rojos": 22,
   "planos": 4,
-  "cerrados": 191,
-  "tasa_tp": 53.9
+  "cerrados": 193,
+  "tasa_tp": 54.4
  },
  "mes": {
-  "dias": 8,
-  "tp": 17,
+  "dias": 9,
+  "tp": 19,
   "sl": 14,
   "abiertos": 0,
-  "no_activados": 17,
-  "rr_neto": 18.0,
-  "verdes": 4,
+  "no_activados": 21,
+  "rr_neto": 23.0,
+  "verdes": 5,
   "rojos": 3,
   "planos": 1,
-  "cerrados": 31,
-  "tasa_tp": 54.8
+  "cerrados": 33,
+  "tasa_tp": 57.6
  },
  "por_instrumento": {
   "ES": {
    "dias": 0,
-   "tp": 52,
+   "tp": 54,
    "sl": 41,
    "abiertos": 10,
-   "no_activados": 89,
-   "rr_neto": 64.0,
+   "no_activados": 90,
+   "rr_neto": 69.0,
    "verdes": 0,
    "rojos": 0,
    "planos": 0,
-   "cerrados": 93,
-   "tasa_tp": 55.9
+   "cerrados": 95,
+   "tasa_tp": 56.8
   },
   "NQ": {
    "dias": 0,
    "tp": 51,
    "sl": 47,
    "abiertos": 3,
-   "no_activados": 97,
+   "no_activados": 100,
    "rr_neto": 44.0,
    "verdes": 0,
    "rojos": 0,
@@ -69,29 +69,29 @@
   },
   "pivote": {
    "dias": 0,
-   "tp": 48,
+   "tp": 49,
    "sl": 30,
    "abiertos": 0,
    "no_activados": 0,
-   "rr_neto": 75.0,
+   "rr_neto": 78.0,
    "verdes": 0,
    "rojos": 0,
    "planos": 0,
-   "cerrados": 78,
-   "tasa_tp": 61.5
+   "cerrados": 79,
+   "tasa_tp": 62.0
   },
   "resistencia": {
    "dias": 0,
-   "tp": 19,
+   "tp": 20,
    "sl": 27,
    "abiertos": 0,
    "no_activados": 0,
-   "rr_neto": -2.0,
+   "rr_neto": 0.0,
    "verdes": 0,
    "rojos": 0,
    "planos": 0,
-   "cerrados": 46,
-   "tasa_tp": 41.3
+   "cerrados": 47,
+   "tasa_tp": 42.6
   },
   "escenario": {
    "dias": 0,
@@ -108,8 +108,8 @@
   }
  },
  "primer_dia": "2026-09-08",
- "ultimo_dia": "2026-12-16",
- "generado": "2026-12-16T15:20",
+ "ultimo_dia": "2026-12-17",
+ "generado": "2026-12-17T15:20",
  "reglas_version": "2026-09-18",
  "dias": [
   {
@@ -5117,6 +5117,83 @@
    "acumulado": 108.0,
    "excluido": "rollover a marzo: niveles publicados en el contrato de diciembre (NQZ6/ESZ6), no comparables con el contrato operado",
    "niveles": {}
+  },
+  {
+   "fecha": "2026-12-17",
+   "rr": 5.0,
+   "tp": 2,
+   "sl": 0,
+   "abiertos": 0,
+   "no_activados": 4,
+   "color": "verde",
+   "completo": true,
+   "acumulado": 113.0,
+   "niveles": {
+    "ES": [
+     {
+      "etiqueta": "soporte 7,085",
+      "rol": "soporte",
+      "direccion": "long",
+      "estado": "no_activado",
+      "rr": null,
+      "rr_parcial": null,
+      "hora": null,
+      "intentos": 1
+     },
+     {
+      "etiqueta": "pivote 7,118",
+      "rol": "pivote",
+      "direccion": "long",
+      "estado": "cumplido",
+      "rr": 3.0,
+      "rr_parcial": null,
+      "hora": "08:47",
+      "intentos": 1
+     },
+     {
+      "etiqueta": "resistencia 7,136",
+      "rol": "resistencia",
+      "direccion": "long",
+      "estado": "cumplido",
+      "rr": 2.0,
+      "rr_parcial": null,
+      "hora": "08:48",
+      "intentos": 2
+     }
+    ],
+    "NQ": [
+     {
+      "etiqueta": "soporte 26,305",
+      "rol": "soporte",
+      "direccion": "long",
+      "estado": "no_activado",
+      "rr": null,
+      "rr_parcial": null,
+      "hora": null,
+      "intentos": 1
+     },
+     {
+      "etiqueta": "pivote 26,853",
+      "rol": "pivote",
+      "direccion": "short",
+      "estado": "no_activado",
+      "rr": null,
+      "rr_parcial": null,
+      "hora": null,
+      "intentos": 1
+     },
+     {
+      "etiqueta": "resistencia 27,766",
+      "rol": "resistencia",
+      "direccion": "short",
+      "estado": "no_activado",
+      "rr": null,
+      "rr_parcial": null,
+      "hora": null,
+      "intentos": 1
+     }
+    ]
+   }
   }
  ]
 }
